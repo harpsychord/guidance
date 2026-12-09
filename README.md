@@ -21,6 +21,8 @@ Each document applies the same standard to itself. A document that requires a qu
 
 The conversational register for assistant replies is published separately and is not part of this set.
 
+A deployment may ship that register alongside these documents. Doing so changes what a model receives: the set below is 27,499 bytes of injection, and adding the register makes it 32,251. The two are not interchangeable, and a signature covers the documents named here rather than any particular deployment.
+
 ## Loading
 
 A server loads the set from a directory containing this index. The index declares the version and the documents it names. Version agreement between the index and each document is not enforced by the loader.
