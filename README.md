@@ -49,7 +49,7 @@ Thanks to the Republic of Estonia and its [e-Residency Program](https://www.e-re
 identity infrastructure that program provides is what makes it possible to
 sign and publish work like this from anywhere.
 
-Slava Ukraini. Heroiam slava.
+Слава Україні. Героям слава.
 
 ## License
 
