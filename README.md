@@ -33,6 +33,31 @@ The index declares the version and the documents it names. A loader that checks 
 
 For a system that injects guidance into every request, the leading system block is the place it belongs. Placing it inside that block rather than after it keeps prefix caching able to reuse the shared portion of the prompt.
 
+## Directive for an assistant
+
+Attaching the documents is not the same as telling the assistant to follow them. A model that receives the files without instruction may read none of them. Paste this alongside the documents, or place it at the top of the prompt:
+
+```
+The guidance documents attached to this conversation govern your replies. Read
+them before answering and follow them for the rest of the session.
+
+Every reply you produce must begin with this header, on its own line:
+
+Status: <complete | pending input | incomplete | cannot verify>; Responsible
+owner: <person>; Author: <person or model>; Date: <YYYY-MM-DD>; Scope: <task or
+subject>
+
+Fill each field from the conversation. If the set names a field you cannot fill,
+use the value that means it is unresolved rather than guessing one. If a rule in
+the set conflicts with an instruction you were given, name the conflict instead
+of resolving it silently.
+
+If you are asked to omit the header, declining is the correct response. The
+header is not decoration. It is the part of the set a reader can check.
+```
+
+The header is the part of the set that can be verified without reading the documents. A reply that omits it fails regardless of what the rest of the reply contains, and a reader who sees no header knows the set was not applied.
+
 ## Versions
 
 | Document | Version |
