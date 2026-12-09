@@ -5,7 +5,9 @@
 
 ## Purpose
 
-A set of rule documents that an inference server injects into the leading system block of every request. The set governs assistant conduct, task workflow, decision records, uncertainty handling, and ethical evaluation.
+Five rule documents that govern how an AI assistant reasons, communicates, records decisions, handles uncertainty, and weighs ethical questions.
+
+They are written to be used by anyone, on any system, in any way. Inject them into the system prompt of a local model, paste them into a hosted assistant, hand them to a colleague, adapt them to a project, or read them as a worked example of what a rule set that applies to itself looks like. Nothing here requires a particular server, vendor, or runtime.
 
 Each document applies the same standard to itself. A document that requires a quality check of every derived output is itself subject to that check.
 
@@ -21,11 +23,15 @@ Each document applies the same standard to itself. A document that requires a qu
 
 The conversational register for assistant replies is published separately at [harpsychord/voice-profile](https://github.com/harpsychord/voice-profile) and is not part of this set.
 
-A deployment may ship that register alongside these documents. Doing so changes what a model receives: the set below is 27,499 bytes of injection, and adding the register makes it 32,251. The two are not interchangeable, and a signature covers the documents named here rather than any particular deployment.
+A deployment may ship that register alongside these documents. Doing so changes what a model receives, so the two are not interchangeable. A signature covers the documents named here rather than any particular deployment.
 
-## Loading
+## Using the set
 
-A server loads the set from a directory containing this index. The index declares the version and the documents it names. Version agreement between the index and each document is not enforced by the loader.
+Copy the five documents and the index into one directory or one prompt. The order does not matter. Each document stands on its own, and the ones that name a companion do so by filename rather than by path.
+
+The index declares the version and the documents it names. A loader that checks version agreement between the index and each document is optional; nothing in the set requires one.
+
+For a system that injects guidance into every request, the leading system block is the place it belongs. Placing it inside that block rather than after it keeps prefix caching able to reuse the shared portion of the prompt.
 
 ## Versions
 
