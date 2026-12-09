@@ -19,7 +19,7 @@ Each document applies the same standard to itself. A document that requires a qu
 
 ## Not included
 
-The conversational register for assistant replies is published separately and is not part of this set.
+The conversational register for assistant replies is published separately at [harpsychord/voice-profile](https://github.com/harpsychord/voice-profile) and is not part of this set.
 
 A deployment may ship that register alongside these documents. Doing so changes what a model receives: the set below is 27,499 bytes of injection, and adding the register makes it 32,251. The two are not interchangeable, and a signature covers the documents named here rather than any particular deployment.
 
