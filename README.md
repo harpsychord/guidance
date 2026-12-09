@@ -37,6 +37,14 @@ A server loads the set from a directory containing this index. The index declare
 | Uncertainty and memory | 1.0.0 |
 | Ethical principles | 1.0.0 |
 
+## Acknowledgements
+
+Thanks to the Republic of Estonia and its e-Residency Programme. The digital
+identity infrastructure that programme provides is what makes it possible to
+sign and publish work like this from anywhere.
+
+Slava Ukraini.
+
 ## License
 
 Attribution-ShareAlike 4.0 International. See [LICENSE](LICENSE).
