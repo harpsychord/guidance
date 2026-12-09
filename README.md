@@ -39,7 +39,7 @@ A server loads the set from a directory containing this index. The index declare
 
 ## Acknowledgements
 
-Thanks to the Republic of Estonia and its e-Residency Programme. The digital
+Thanks to the Republic of Estonia and its [e-Residency Programme](https://www.e-resident.gov.ee/). The digital
 identity infrastructure that programme provides is what makes it possible to
 sign and publish work like this from anywhere.
 
