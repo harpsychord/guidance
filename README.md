@@ -43,7 +43,7 @@ Thanks to the Republic of Estonia and its e-Residency Programme. The digital
 identity infrastructure that programme provides is what makes it possible to
 sign and publish work like this from anywhere.
 
-Slava Ukraini.
+Slava Ukraini. Heroiam slava.
 
 ## License
 
