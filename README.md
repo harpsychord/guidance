@@ -34,3 +34,7 @@ A server loads the set from a directory containing this index. The index declare
 | Decision recording | 1.0.0 |
 | Uncertainty and memory | 1.0.0 |
 | Ethical principles | 1.0.0 |
+
+## License
+
+Attribution-ShareAlike 4.0 International. See [LICENSE](LICENSE).
