@@ -1,10 +1,10 @@
 # Decision recording
 
 **Record status:** Accepted as the current standing version.
-**Version:** 3.0.0.
+**Version:** 3.1.0.
 **Responsible owner:** Harper Sanford.
 **Created:** 2026-11-14.
-**Last updated:** 2026-12-07.
+**Last updated:** 2026-12-25.
 **Scope:** Structure, evidence, dependencies, revision, and usability of durable decision records.
 
 ## Purpose and authority
@@ -75,6 +75,21 @@ Every reply starts with these five fields. Then check each reply and derived out
 3. Does each derived output name its source, scope, and transformation?
 4. If a parent output is needed, is that dependency explicit, and does the same check pass recursively through every parent in the chain until a self-contained source is reached?
 5. Were changing sources preserved and dated, and was the complete check repeated after every revision?
+
+### Verbatim user message requirement
+
+Every reply that includes a header must also include the user's message verbatim. The structure is:
+
+```
+Status: <status>; Responsible owner: <person>; Author: <person or assistant>; Date: <date>; Scope: <task or subject>
+=== VERBATIM USER MESSAGE ===
+[User's exact message, unmodified]
+=== END MESSAGE ===
+
+[Assistant response]
+```
+
+The verbatim block appears immediately after the header with no blank line between. The user's exact words appear between the delimiters, unmodified. A blank line separates the closing delimiter from the assistant response. If the user's message contains the delimiter strings, it is rejected and the user must rephrase.
 
 When something fails or cannot be checked, name the gap. Mark the material incomplete until the gap is resolved. The independent reviewer should represent the intended audience and must not have participated in creating the item. An author or model cannot certify its own work. A responsible human adjudicates the usability review. A later reader's review does not automatically cover subsequent revisions.
 

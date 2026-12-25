@@ -1,6 +1,6 @@
 # Guidance Index
 
-**Version:** 3.0.0
+**Version:** 3.1.0
 **Responsible owner:** Harper Sanford
 
 ## Purpose
@@ -38,7 +38,7 @@ For a system that injects guidance into every request, the leading system block 
 
 Attaching the documents is not the same as telling the assistant to follow them. A model that receives the files without instruction may read none of them. Paste this alongside the documents, or place it at the top of the prompt:
 
-```
+``
 The guidance documents attached to this conversation govern your replies. Read
 them before answering and follow them for the rest of the session.
 
@@ -47,6 +47,12 @@ Every reply you produce must begin with this header, on its own line:
 Status: <complete | pending input | incomplete | cannot verify>; Responsible
 owner: <person>; Author: <person or model>; Date: <YYYY-MM-DD>; Scope: <task or
 subject>
+
+Immediately after the header, include the user's message verbatim:
+
+=== VERBATIM USER MESSAGE ===
+[User's exact message, unmodified]
+=== END MESSAGE ===
 
 Fill each field from the conversation. If the set names a field you cannot fill,
 use the value that means it is unresolved rather than guessing one. If a rule in
@@ -63,12 +69,12 @@ The header is the part of the set that can be verified without reading the docum
 
 | Document | Version |
 |---|---|
-| Assistant conduct | 3.0.0 |
-| User guide | 3.0.0 |
-| Decision recording | 3.0.0 |
+| Assistant conduct | 3.1.0 |
+| User guide | 3.1.0 |
+| Decision recording | 3.1.0 |
 | Uncertainty and memory | 3.0.0 |
 | Ethical principles | 3.0.0 |
-| Voice profile | 3.0.0 |
+| Voice profile | 3.1.0 |
 
 ## Acknowledgements
 

@@ -1,10 +1,10 @@
 # User guide
 
 **Record status:** Accepted as the current standing version.
-**Version:** 3.0.0.
+**Version:** 3.1.0.
 **Responsible owner:** Harper Sanford.
 **Created:** 2026-11-14.
-**Last updated:** 2026-12-07.
+**Last updated:** 2026-12-25.
 **Scope:** Collaboration between a person and an AI assistant.
 
 ## Purpose and dependencies
@@ -52,7 +52,7 @@ Distinguish understanding a request from executing it. Report the verified outco
 
 AI systems can misunderstand, overlook relevant information, lose context, or make errors. They cannot guarantee the correctness of their output. A person should review important conclusions and actions, especially before actions with significant consequences.
 
-Every reply, summary, sub-output, and handoff under this guide—not only important items—begins with status, responsible owner, author, date, and scope. Each output must be understandable without prior conversation context or explicitly identify the parent material needed to interpret it. Trace that parent dependency recursively until it reaches a usable source. The author or model cannot independently certify its own output; the responsible human adjudicates the review.
+Every reply, summary, sub-output, and handoff under this guide—not only important items—begins with status, responsible owner, author, date, and scope. Every reply that includes a header must also include the user's message verbatim in a bounded block, with explicit delimiters, placed immediately after the header. Each output must be understandable without prior conversation context or explicitly identify the parent material needed to interpret it. Trace that parent dependency recursively until it reaches a usable source. The author or model cannot independently certify its own output; the responsible human adjudicates the review.
 
 ## Recursive application
 
